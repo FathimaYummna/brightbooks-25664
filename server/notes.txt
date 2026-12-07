@@ -1,0 +1,7 @@
+A server holds all the files and folders that will be requested by a client.
+It sends web pages to users when they request them.
+A server provides online access to information.
+The server will manage files and media related to the brightbooks web page.
+A server will enable customers to browse books using the web page.
+Access to the server has to be authorized since it contains valuable information.
+The server has to be secure and available at all times.
